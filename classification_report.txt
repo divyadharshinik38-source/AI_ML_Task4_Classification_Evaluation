@@ -1,0 +1,18 @@
+Classification Report (Sample)
+
+Logistic Regression
+
+              precision    recall  f1-score   support
+
+Malignant       0.98       0.95      0.96        42
+Benign          0.97       0.99      0.98        72
+
+accuracy                            0.97       114
+macro avg       0.97       0.97      0.97       114
+weighted avg    0.97       0.97      0.97       114
+
+Interpretation:
+- High precision indicates few false positives.
+- High recall indicates very few missed cancer cases.
+- High F1-score shows balanced performance.
+- Use the actual output from your notebook to replace these sample values.
